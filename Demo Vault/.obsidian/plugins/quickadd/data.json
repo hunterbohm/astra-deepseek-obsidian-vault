@@ -1,0 +1,711 @@
+{
+  "choices": [
+    {
+      "id": "e5f2406e-1b2c-4520-962a-d51c7300d747",
+      "name": "Task",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "344e21fa-64e4-4ab9-b2b6-0e26ffd4e18d",
+        "name": "Task",
+        "commands": [
+          {
+            "name": "Capture task",
+            "type": "UserScript",
+            "id": "73cb910e-6e8b-4215-a38c-91efef59c9ea",
+            "path": "System/Scripts/quickadd-task.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "811bbec0-ec97-4fbe-8a86-b55dd95f1a53",
+      "name": "Daily",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "a2ca9ba9-990b-44f2-bcda-51bfe41c5d52",
+        "name": "Daily",
+        "commands": [
+          {
+            "name": "Daily note",
+            "type": "UserScript",
+            "id": "3fca2f15-ea98-4c55-b450-48289d4ba71c",
+            "path": "System/Scripts/quickadd-daily.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "5102faf2-e3f1-4bd6-a227-709eb2fa2ce7",
+      "name": "Weekly",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "d8128671-a688-4d56-9ba0-3e27518de5df",
+        "name": "Weekly",
+        "commands": [
+          {
+            "name": "Weekly note",
+            "type": "UserScript",
+            "id": "34c9fbd6-e121-4e6e-ae1e-09cc5cb94a99",
+            "path": "System/Scripts/quickadd-weekly.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "59d8ad11-4ae2-490f-a27e-60f75758724c",
+      "name": "Inbox Note",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "1a32634d-7977-46f7-ba84-f23dea94c118",
+        "name": "Inbox Note",
+        "commands": [
+          {
+            "name": "Capture Inbox Note",
+            "type": "UserScript",
+            "id": "aa8ec242-e486-4aac-bcdc-b7d533d06a47",
+            "path": "System/Scripts/quickadd-inbox-note.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "f44464ec-a879-403e-beb2-d91dfea6b7cd",
+      "name": "Journal Fragment",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "e83d8501-7b91-48eb-9f53-2ece07f9c5e9",
+        "name": "Journal Fragment",
+        "commands": [
+          {
+            "name": "Capture Journal Fragment",
+            "type": "UserScript",
+            "id": "18aa21dd-e268-4957-a712-2b7fbbb98140",
+            "path": "System/Scripts/quickadd-journal.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "a31462d8-0238-4ba6-a267-9ff68feb1bd7",
+      "name": "System",
+      "type": "Multi",
+      "command": false,
+      "choices": [
+        {
+          "id": "a70cad7b-5437-496d-a83c-4d3b8724c4d5",
+          "name": "Create Inbox Note file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Inbox Note.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Inbox"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "3ca9ab5d-6250-4a08-a6fe-1125a81d5db9",
+          "name": "Create Journal Fragment file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Journal Fragment.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Journal"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "b5ba5c2c-ce86-4756-9416-68a5a2a278b2",
+          "name": "Create Area file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Area.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Areas"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "37288b3d-781f-4ad9-952b-a922a03844dd",
+          "name": "Create Project file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Project.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Projects"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "f5bf7449-c2d4-438b-afab-dbe7ec81f5ca",
+          "name": "Create Client file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Client.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Relationships/Clients"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "0a2cd4be-e6ed-4c59-aee4-445bb75dd112",
+          "name": "Create Contact file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Contact.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Relationships/Contacts"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "3b1c9a6e-5f2d-4c7b-9e10-6a4d8c2f7b31",
+          "name": "Create Meeting file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Meeting.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Relationships/Meetings"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        },
+        {
+          "id": "21f35869-1d59-4fed-9984-5d2fc14a3614",
+          "name": "Create Resource file",
+          "type": "Template",
+          "command": false,
+          "templatePath": "System/Templates/Resource.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:filename|optional}}"
+          },
+          "discoverExistingNotesBeforeCreate": false,
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "Resources"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "copyLinkToClipboard": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "doNothing"
+          }
+        }
+      ],
+      "collapsed": false
+    },
+    {
+      "id": "571dcba1-d06a-4bf2-973b-7f08a9217834",
+      "name": "Area",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "fbe93833-4be6-496b-bfc0-924b07126347",
+        "name": "Area",
+        "commands": [
+          {
+            "name": "Capture Area",
+            "type": "UserScript",
+            "id": "5ab6e6b7-0567-429d-b557-73785e021c74",
+            "path": "System/Scripts/quickadd-area.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "88f6c639-e447-4923-b51f-a09440cf21b7",
+      "name": "Project",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "f549eeab-2626-45ab-baa5-09795f668b6f",
+        "name": "Project",
+        "commands": [
+          {
+            "name": "Capture Project",
+            "type": "UserScript",
+            "id": "8f6bdf8d-2105-4fb0-8231-974b1c49261d",
+            "path": "System/Scripts/quickadd-project.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "78f8ccc0-3bac-40b0-b880-0fa5f3ccf00e",
+      "name": "Client",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "369c5ce6-2664-435f-bd08-d614a22adc9d",
+        "name": "Client",
+        "commands": [
+          {
+            "name": "Capture client",
+            "type": "UserScript",
+            "id": "2dc1dc75-ad4a-45e5-b458-2bc8f8dcb58b",
+            "path": "System/Scripts/quickadd-client.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "8f9fc4dd-fa51-440e-ae5c-d6210f819172",
+      "name": "Contact",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "f6d62d21-7094-4971-9b00-f94470d029c4",
+        "name": "Contact",
+        "commands": [
+          {
+            "name": "Capture contact",
+            "type": "UserScript",
+            "id": "7d4cd9c0-3b8a-409a-a607-5eb2c05503c2",
+            "path": "System/Scripts/quickadd-contact.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "ea2e1c3b-1301-4a9a-a640-2db09508da7d",
+      "name": "Resource",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "452c6d8a-6641-4241-ac8e-797c4e8eae3f",
+        "name": "Resource",
+        "commands": [
+          {
+            "name": "Capture resource",
+            "type": "UserScript",
+            "id": "84502495-313f-439a-805a-bf9384a08321",
+            "path": "System/Scripts/quickadd-resource.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "4e6d2b81-7c3a-4f09-8b15-2d9c6a0e7f43",
+      "name": "Meeting",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "7f2a9c48-1e6b-4d75-9c03-8b4f6a2d5e19",
+        "name": "Meeting",
+        "commands": [
+          {
+            "name": "Capture meeting",
+            "type": "UserScript",
+            "id": "5c8e1d3f-9b24-4a67-8e05-1f7d3c9b6a28",
+            "path": "System/Scripts/quickadd-meeting.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    },
+    {
+      "id": "9b3c7e15-4a62-4d18-8f70-5c2e1b9d6a04",
+      "name": "Meeting Follow-up",
+      "type": "Macro",
+      "command": true,
+      "macro": {
+        "id": "1a5f8d92-7b34-4e60-9d18-3c6e2f8b4a57",
+        "name": "Meeting Follow-up",
+        "commands": [
+          {
+            "name": "Capture meeting follow-up",
+            "type": "UserScript",
+            "id": "8d4b2e6f-5a13-4c79-9b82-6e0f3a7d5c91",
+            "path": "System/Scripts/quickadd-meeting-followup.js",
+            "settings": {}
+          }
+        ]
+      },
+      "runOnStartup": false
+    }
+  ],
+  "inputPrompt": "single-line",
+  "persistInputPromptDrafts": true,
+  "useSelectionAsCaptureValue": true,
+  "namePastedImagesAfterNoteTitle": false,
+  "searchNestedChoices": true,
+  "templateFolderLauncherRow": "bottom",
+  "devMode": false,
+  "templateFolderPaths": [],
+  "announceUpdates": "major",
+  "version": "2.25.0",
+  "globalVariables": {},
+  "onePageInputEnabled": false,
+  "disableOnlineFeatures": true,
+  "enableUriCallbacks": false,
+  "enableRibbonIcon": false,
+  "showCaptureNotification": true,
+  "showInputCancellationNotification": false,
+  "enableTemplatePropertyTypes": false,
+  "dateAliases": {
+    "t": "today",
+    "tm": "tomorrow",
+    "yd": "yesterday",
+    "nw": "next week",
+    "nm": "next month",
+    "ny": "next year",
+    "lw": "last week",
+    "lm": "last month",
+    "ly": "last year"
+  },
+  "ai": {
+    "defaultModel": "Ask me",
+    "defaultSystemPrompt": "As an AI assistant within Obsidian, your primary goal is to help users manage their ideas and knowledge more effectively. Format your responses using Markdown syntax. Please use the [[Obsidian]] link format. You can write aliases for the links by writing [[Obsidian|the alias after the pipe symbol]]. To use mathematical notation, use LaTeX syntax. LaTeX syntax for larger equations should be on separate lines, surrounded with double dollar signs ($$). You can also inline math expressions by wrapping it in $ symbols. For example, use $$w_{ij}^{\\text{new}}:=w_{ij}^{\\text{current}}+\\eta\\cdot\\delta_j\\cdot x_{ij}$$ on a separate line, but you can write \"($\\eta$ = learning rate, $\\delta_j$ = error term, $x_{ij}$ = input)\" inline.",
+    "promptTemplatesFolderPath": "",
+    "showAssistant": true,
+    "providers": [
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "kind": "openai",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gpt-5.5",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false
+          },
+          {
+            "name": "gpt-5.4",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false
+          },
+          {
+            "name": "gpt-5.4-mini",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false
+          },
+          {
+            "name": "gpt-5.4-nano",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false
+          },
+          {
+            "name": "gpt-4.1",
+            "maxTokens": 1047576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gpt-4.1-mini",
+            "maxTokens": 1047576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gpt-4o",
+            "maxTokens": 128000,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gpt-4o-mini",
+            "maxTokens": 128000,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true
+          },
+          {
+            "name": "o3",
+            "maxTokens": 200000,
+            "maxOutputTokens": 100000,
+            "supportsTemperature": false
+          },
+          {
+            "name": "o4-mini",
+            "maxTokens": 200000,
+            "maxOutputTokens": 100000,
+            "supportsTemperature": false
+          }
+        ],
+        "autoSyncModels": true,
+        "modelSource": "modelsDev"
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "endpoint": "https://generativelanguage.googleapis.com",
+        "kind": "gemini",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gemini-3.5-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-3.1-pro-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-3.1-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-3-pro-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-3-flash-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-2.5-pro",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-2.5-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          },
+          {
+            "name": "gemini-2.5-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true
+          }
+        ],
+        "autoSyncModels": true,
+        "modelSource": "modelsDev"
+      }
+    ],
+    "confirmToolCalls": "destructive"
+  },
+  "migrations": {
+    "migrateToMacroIDFromEmbeddedMacro": true,
+    "useQuickAddTemplateFolder": true,
+    "incrementFileNameSettingMoveToDefaultBehavior": true,
+    "consolidateFileExistsBehavior": true,
+    "repairTemplateFileExistsBehavior": true,
+    "mutualExclusionInsertAfterAndWriteToBottomOfFile": true,
+    "setVersionAfterUpdateModalRelease": true,
+    "addDefaultAIProviders": true,
+    "removeMacroIndirection": true,
+    "migrateFileOpeningSettings": true,
+    "backfillFileOpeningDefaults": true,
+    "setProviderModelDiscoveryMode": true,
+    "migrateProviderApiKeysToSecretStorage": true,
+    "migrateToMultipleTemplateFolders": true,
+    "refreshStaleDefaultModelSeeds": true,
+    "pinAiModelRefs": true
+  }
+}

@@ -1,0 +1,33 @@
+formulas:
+  unfinished: 'status != "completed" && status != "cancelled"'
+  overdueScheduled: 'scheduled.isEmpty() == false && date(scheduled) < today()'
+  overdueDue: 'due.isEmpty() == false && date(due) < today()'
+  isOverdue: 'formula.unfinished && (formula.overdueScheduled || formula.overdueDue)'
+  scheduledToday: 'scheduled.isEmpty() == false && date(scheduled).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")'
+  dueToday: 'due.isEmpty() == false && date(due).format("YYYY-MM-DD") == today().format("YYYY-MM-DD")'
+  isToday: 'formula.unfinished && (formula.scheduledToday || formula.dueToday) && formula.isOverdue != true'
+  attentionDate: 'if(scheduled.isEmpty() == false && due.isEmpty() == false, if(date(scheduled).format("YYYY-MM-DD") < date(due).format("YYYY-MM-DD"), date(scheduled).format("YYYY-MM-DD"), date(due).format("YYYY-MM-DD")), if(scheduled.isEmpty() == false, date(scheduled).format("YYYY-MM-DD"), if(due.isEmpty() == false, date(due).format("YYYY-MM-DD"), due)))'
+  Status: 'if(status == "inbox", "Inbox", if(status == "planned", "Planned", if(status == "ready", "Ready", if(status == "in-progress", "In Progress", if(status == "waiting", "Waiting", if(status == "someday", "Someday/Maybe", if(status == "completed", "Completed", if(status == "cancelled", "Cancelled", status))))))))'
+views:
+  - type: tasknotesTaskList
+    name: "Inbox"
+    filters:
+      and:
+        - 'list(note["type"]).contains("task")'
+        - '["Planning/Tasks/2026-09-11-180923-f35f5e39.md"].contains(file.path)'
+    order:
+      - formula.Status
+      - status
+      - priority
+      - due
+      - scheduled
+      - projects
+      - contexts
+      - tags
+    sort:
+      - column: formula.attentionDate
+        direction: ASC
+      - column: title
+        direction: ASC
+      - column: id
+        direction: ASC

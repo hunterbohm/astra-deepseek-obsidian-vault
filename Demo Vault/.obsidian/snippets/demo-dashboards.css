@@ -1,0 +1,1435 @@
+/* Scoped to daily and weekly dashboard notes (cssclasses: demo-daily /
+   demo-weekly) and the shared dashboard surfaces. Keeps normal editing
+   elsewhere untouched. */
+
+.demo-daily .markdown-preview-sizer,
+.demo-daily .cm-sizer,
+.demo-weekly .markdown-preview-sizer,
+.demo-weekly .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-daily .markdown-preview-section,
+.demo-weekly .markdown-preview-section {
+  padding-bottom: 4rem;
+}
+
+/* Capture (daily) and weekly-navigation controls share one control style in
+   both dashboard note types. */
+.demo-daily .demo-daily-controls,
+.demo-daily .demo-week-controls,
+.demo-weekly .demo-week-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.25rem 0 1.25rem;
+}
+
+.demo-daily .demo-daily-controls button,
+.demo-daily .demo-week-controls button,
+.demo-weekly .demo-week-controls button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-daily .demo-daily-controls button:hover,
+.demo-daily .demo-week-controls button:hover,
+.demo-weekly .demo-week-controls button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-daily .demo-daily-controls button:focus-visible,
+.demo-daily .demo-week-controls button:focus-visible,
+.demo-daily .demo-week-controls select:focus-visible,
+.demo-weekly .demo-week-controls button:focus-visible,
+.demo-weekly .demo-week-controls select:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-daily .demo-daily-controls button.demo-primary,
+.demo-daily .demo-week-controls button.demo-primary,
+.demo-weekly .demo-week-controls button.demo-primary {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-daily .demo-daily-controls button.demo-primary:hover,
+.demo-daily .demo-week-controls button.demo-primary:hover,
+.demo-weekly .demo-week-controls button.demo-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.demo-daily .demo-week-controls select,
+.demo-weekly .demo-week-controls select {
+  max-width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  padding: 0.3rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+/* Weekly list failures and malformed weekly files are a visible repair state. */
+.demo-daily .demo-week-error,
+.demo-weekly .demo-week-error {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--background-modifier-error);
+  border-radius: 6px;
+  color: var(--text-error);
+  font-size: 0.85rem;
+}
+
+.demo-daily .demo-week-error-row,
+.demo-weekly .demo-week-error-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.35rem;
+  color: var(--text-normal);
+}
+
+.demo-daily .demo-week-error-row button,
+.demo-weekly .demo-week-error-row button {
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.demo-daily .demo-week-error-row button:focus-visible,
+.demo-weekly .demo-week-error-row button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-daily .block-language-base,
+.demo-daily .bases-embed,
+.demo-weekly .block-language-base,
+.demo-weekly .bases-embed {
+  margin-bottom: 1.5rem;
+}
+
+/* Shared recurring-row controls (approved C3/C7 exception): the recurring
+   rows sit in the same ordered list as the native one-off run embeds. */
+.demo-daily .demo-task-list--recurring,
+.demo-tasks .demo-task-list--recurring,
+.demo-record .demo-task-list--recurring {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.demo-daily .demo-task-row--recurring,
+.demo-tasks .demo-task-row--recurring,
+.demo-record .demo-task-row--recurring {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+}
+
+.demo-daily .demo-task-row--recurring .demo-task-title,
+.demo-tasks .demo-task-row--recurring .demo-task-title,
+.demo-record .demo-task-row--recurring .demo-task-title {
+  flex: 1 1 10rem;
+  font-weight: var(--font-medium);
+}
+
+.demo-daily .demo-task-status,
+.demo-tasks .demo-task-status,
+.demo-record .demo-task-status {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.demo-daily .demo-task-meta,
+.demo-tasks .demo-task-meta,
+.demo-record .demo-task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.demo-daily .demo-task-actions,
+.demo-tasks .demo-task-actions,
+.demo-record .demo-task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.demo-daily .demo-task-actions button,
+.demo-tasks .demo-task-actions button,
+.demo-record .demo-task-actions button {
+  padding: 0.25rem 0.6rem;
+}
+
+.demo-daily .demo-integrity,
+.demo-tasks .demo-integrity,
+.demo-record .demo-integrity {
+  margin-bottom: 1rem;
+}
+
+/* Frozen daily history (ticket 04): read-only rows with copied observed
+   values and links resolved from the immutable task ID at render time. */
+.demo-daily .demo-task-history {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.demo-daily .demo-task-row--history {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: var(--background-secondary-alt);
+}
+
+.demo-daily .demo-task-row--history .demo-task-title {
+  flex: 1 1 10rem;
+  font-weight: var(--font-medium);
+}
+
+.demo-daily .demo-task-unresolved {
+  color: var(--text-muted);
+  border-bottom: 1px dashed var(--background-modifier-border);
+}
+
+.demo-daily .demo-task-history-empty,
+.demo-daily .demo-task-history-meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.demo-daily .demo-task-history-meta {
+  margin-top: 0.25rem;
+}
+
+/* A partial day that saw nothing is not the observed-empty state, and a
+   missing or failing history reader is a dependency error, not "no history". */
+.demo-daily .demo-task-history-empty--partial {
+  font-style: italic;
+}
+
+.demo-daily .demo-task-history-unavailable {
+  color: var(--text-error);
+}
+
+/* Native Add/New routes inside the embedded task views bypass the shared
+   capture path; hide them within the scoped daily surface only. */
+.demo-daily .internal-embed.bases-embed button[aria-label="New"],
+.demo-daily .bases-view button[aria-label="New"],
+.demo-daily .internal-embed.bases-embed button.text-icon-button[aria-label="New"] {
+  display: none !important;
+}
+
+/* Shared view embeds are layout content, not documents: drop the embed file
+   title/link chrome and any property panel inside them. */
+.demo-daily .internal-embed .markdown-embed-title,
+.demo-daily .internal-embed .markdown-embed-link,
+.demo-weekly .internal-embed .markdown-embed-title,
+.demo-weekly .internal-embed .markdown-embed-link {
+  display: none !important;
+}
+
+.demo-daily .internal-embed .metadata-container,
+.demo-daily .internal-embed .frontmatter-container,
+.demo-weekly .internal-embed .metadata-container,
+.demo-weekly .internal-embed .frontmatter-container {
+  display: none !important;
+}
+
+/* Dashboard hierarchy: inside the demo period dashboards the functional
+   title, navigation, and controls come first, so the raw frontmatter panel
+   and Obsidian's inline filename title are hidden here only. Properties stay
+   reachable in source mode, the Properties sidebar, and every ordinary note,
+   which are unaffected. */
+.demo-daily .metadata-container,
+.demo-daily .frontmatter-container,
+.demo-daily .inline-title,
+.demo-weekly .metadata-container,
+.demo-weekly .frontmatter-container,
+.demo-weekly .inline-title {
+  display: none !important;
+}
+
+/* Tasks dashboard (cssclasses: demo-tasks): the shared control view selects
+   one native TaskNotes Base at a time; these rules only lay out the controls
+   and remove embed chrome inside this scoped surface. */
+.demo-tasks .markdown-preview-sizer,
+.demo-tasks .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-tasks .demo-tasks-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 0 1.25rem;
+}
+
+.demo-tasks .demo-tasks-actions,
+.demo-tasks .demo-tasks-tabs,
+.demo-tasks .demo-tasks-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-tasks .demo-tasks-filters {
+  border-left: 1px solid var(--background-modifier-border);
+  padding-left: 0.5rem;
+}
+
+.demo-tasks .demo-tasks-controls button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-tasks .demo-tasks-controls button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-tasks .demo-tasks-controls button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-tasks .demo-tasks-controls button.demo-primary,
+.demo-tasks .demo-tasks-controls button.demo-tab-active,
+.demo-tasks .demo-tasks-controls button.demo-chip-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-tasks .demo-tasks-controls button.demo-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.demo-tasks .demo-tasks-controls button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.demo-tasks .block-language-base,
+.demo-tasks .bases-embed {
+  margin-bottom: 1.5rem;
+}
+
+/* Native Add/New routes inside the embedded task views bypass the shared
+   capture path; hide them within the scoped Tasks surface only. */
+.demo-tasks .internal-embed.bases-embed button[aria-label="New"],
+.demo-tasks .bases-view button[aria-label="New"],
+.demo-tasks .internal-embed.bases-embed button.text-icon-button[aria-label="New"] {
+  display: none !important;
+}
+
+/* Shared view embeds are layout content, not documents: drop the embed file
+   title/link chrome and any property panel inside them. */
+.demo-tasks .internal-embed .markdown-embed-title,
+.demo-tasks .internal-embed .markdown-embed-link {
+  display: none !important;
+}
+
+.demo-tasks .internal-embed .metadata-container,
+.demo-tasks .internal-embed .frontmatter-container {
+  display: none !important;
+}
+
+.demo-tasks .metadata-container,
+.demo-tasks .frontmatter-container,
+.demo-tasks .inline-title {
+  display: none !important;
+}
+
+.demo-daily .demo-integrity,
+.demo-tasks .demo-integrity {
+  margin: 0.25rem 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--text-warning);
+  background: var(--background-secondary);
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.demo-daily .demo-integrity p,
+.demo-tasks .demo-integrity p {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+}
+
+.demo-daily .demo-integrity ul,
+.demo-tasks .demo-integrity ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.demo-daily .demo-integrity a,
+.demo-tasks .demo-integrity a {
+  cursor: pointer;
+}
+
+/* Record dashboards (cssclasses: demo-record): project and area pages use the
+   shared Record Dashboard view and generated context Bases. These rules apply
+   the same conventions as the period and Tasks dashboards: full width, no raw
+   metadata or duplicate inline/embed titles, no native New route inside the
+   embedded task Base, wrapped controls with visible focus, and no placeholder
+   summary for area records. */
+.demo-record .markdown-preview-sizer,
+.demo-record .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-record .markdown-preview-section {
+  padding-bottom: 4rem;
+}
+
+.demo-record .metadata-container,
+.demo-record .frontmatter-container,
+.demo-record .inline-title {
+  display: none !important;
+}
+
+.demo-record .internal-embed .markdown-embed-title,
+.demo-record .internal-embed .markdown-embed-link {
+  display: none !important;
+}
+
+.demo-record .internal-embed .metadata-container,
+.demo-record .internal-embed .frontmatter-container {
+  display: none !important;
+}
+
+/* Native Add/New routes inside the embedded task Base bypass the shared
+   QuickAdd capture path; hide them within the scoped record surface only. */
+.demo-record .internal-embed.bases-embed button[aria-label="New"],
+.demo-record .bases-view button[aria-label="New"],
+.demo-record .internal-embed.bases-embed button.text-icon-button[aria-label="New"] {
+  display: none !important;
+}
+
+/* TaskNotes injects a relationships widget whose link points at
+   TaskNotes/Views/relationships.base, which this vault does not define. Hide
+   the widget inside the scoped record surface; task and project relationships
+   themselves are unaffected. */
+.demo-record .tasknotes-relationships-widget,
+.demo-record .bases-view-relationships-widget {
+  display: none !important;
+}
+
+.demo-record .demo-record-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 0 1.25rem;
+}
+
+.demo-record .demo-record-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+  margin: 0 0 0.75rem;
+}
+
+.demo-record .demo-record-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.demo-record .demo-record-label {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.demo-record .demo-record-value {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.demo-record .demo-record-tabs,
+.demo-record .demo-record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-record .demo-record-controls button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-record .demo-record-controls button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-record .demo-record-controls button:focus-visible,
+.demo-record .demo-record-controls select:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-record .demo-record-controls button.demo-primary,
+.demo-record .demo-record-controls button.demo-tab-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-record .demo-record-controls button.demo-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.demo-record .demo-record-controls select {
+  max-width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  padding: 0.3rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+.demo-record .demo-record-blocked {
+  margin: 0.5rem 0 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--background-modifier-error);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.demo-record .demo-record-blocked p {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+}
+
+.demo-record .demo-record-blocked ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.demo-record .block-language-base,
+.demo-record .bases-embed {
+  margin-bottom: 1.5rem;
+}
+
+/* Filter state summary lives beside the selects and updates in place after a
+   real selection change or reset (no page rewrite is guaranteed). */
+.demo-tasks .demo-context-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-tasks .demo-context-summary .demo-context-active {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.demo-record .demo-context-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Clients directory (ticket 07): the Clients area page lists company records
+   with creation controls until the shared area layout arrives in 11. The
+   record-projects list is the client page's Projects tab. Both are scoped to
+   the demo-record surface. */
+.demo-record .demo-clients-controls,
+.demo-record .demo-record-actions,
+.demo-record .demo-record-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-record .demo-clients-controls {
+  margin: 0.25rem 0 1rem;
+}
+
+.demo-record .demo-clients-controls button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-record .demo-clients-controls button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-record .demo-clients-controls button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-record .demo-clients-controls button.demo-primary {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-record .demo-clients-controls button.demo-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.demo-record .demo-clients-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.demo-record .demo-record-projects {
+  margin: 0.5rem 0 1.5rem;
+}
+
+.demo-record .demo-record-projects ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+/* Projects portfolio (cssclasses: demo-projects, ticket 09). One shared record
+   set renders as cards, a sortable table, or a status board; these rules lay
+   out the layouts, charts, attention state, and drop targets, and stack them
+   for narrow layouts. All styling stays inside this scoped surface. */
+.demo-projects .markdown-preview-sizer,
+.demo-projects .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-projects .markdown-preview-section {
+  padding-bottom: 4rem;
+}
+
+.demo-projects .metadata-container,
+.demo-projects .frontmatter-container,
+.demo-projects .inline-title {
+  display: none !important;
+}
+
+.demo-projects .internal-embed .markdown-embed-title,
+.demo-projects .internal-embed .markdown-embed-link {
+  display: none !important;
+}
+
+.demo-projects .internal-embed .metadata-container,
+.demo-projects .internal-embed .frontmatter-container {
+  display: none !important;
+}
+
+.demo-projects .demo-projects-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 0 1.25rem;
+}
+
+.demo-projects .demo-projects-actions,
+.demo-projects .demo-projects-layouts,
+.demo-projects .demo-context-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-projects .demo-projects-layouts {
+  border-left: 1px solid var(--background-modifier-border);
+  padding-left: 0.5rem;
+}
+
+.demo-projects .demo-projects-controls button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-projects-controls button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-projects .demo-projects-controls button:focus-visible,
+.demo-projects .demo-projects-controls select:focus-visible,
+.demo-projects .demo-projects-table button:focus-visible,
+.demo-projects .demo-board-column select:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-projects .demo-projects-controls button.demo-primary,
+.demo-projects .demo-projects-controls button.demo-layout-active,
+.demo-projects .demo-projects-controls button.demo-terminal-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-projects .demo-projects-controls button.demo-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.demo-projects .demo-projects-controls button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.demo-projects .demo-projects-controls select {
+  max-width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  padding: 0.3rem 0.5rem;
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-context-active {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-projects-review,
+.demo-projects .demo-projects-blocked {
+  margin: 0.5rem 0 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--background-modifier-error);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.demo-projects .demo-projects-review {
+  border-color: var(--text-warning);
+  border-left-width: 3px;
+}
+
+.demo-projects .demo-projects-review p,
+.demo-projects .demo-projects-blocked p {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+}
+
+.demo-projects .demo-projects-review ul,
+.demo-projects .demo-projects-blocked ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.demo-projects .demo-projects-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.demo-projects .demo-project-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-secondary);
+  padding: 0.75rem;
+  min-width: 0;
+}
+
+.demo-projects .demo-project-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.demo-projects .demo-project-attention {
+  margin-bottom: 0.35rem;
+}
+
+.demo-projects .demo-attention-badge {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--text-warning);
+  color: var(--text-warning);
+  font-size: 0.75rem;
+}
+
+.demo-projects .demo-attention-ok {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.demo-projects .demo-attention-muted {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.demo-projects .demo-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-project-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.demo-projects .demo-project-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.demo-projects .demo-status {
+  display: inline-block;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.demo-projects .demo-status-active {
+  border-color: var(--interactive-accent);
+  color: var(--interactive-accent);
+}
+
+.demo-projects .demo-project-chart {
+  margin-top: 0.5rem;
+}
+
+.demo-projects .demo-project-chart-title {
+  margin: 0 0 0.25rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.demo-projects .demo-project-empty {
+  margin: 0;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-chart-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.demo-projects .demo-chart-row {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 1fr) minmax(2rem, 2fr) 1.5rem;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+}
+
+.demo-projects .demo-chart-today .demo-chart-label {
+  color: var(--text-normal);
+  font-weight: 600;
+}
+
+.demo-projects .demo-chart-label {
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.demo-projects .demo-chart-track {
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--background-modifier-border);
+  overflow: hidden;
+}
+
+.demo-projects .demo-chart-bar {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--interactive-accent);
+}
+
+.demo-projects .demo-chart-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.demo-projects .demo-chart-text {
+  margin: 0.4rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+}
+
+/* Sortable table: the table scrolls inside its own region on narrow layouts
+   instead of widening the page. */
+.demo-projects .demo-projects-table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.demo-projects .demo-projects-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.demo-projects .demo-projects-table th,
+.demo-projects .demo-projects-table td {
+  text-align: left;
+  padding: 0.35rem 0.6rem;
+  border-bottom: 1px solid var(--background-modifier-border);
+  white-space: nowrap;
+}
+
+.demo-projects .demo-projects-table th {
+  position: sticky;
+  top: 0;
+  background: var(--background-primary);
+}
+
+.demo-projects .demo-projects-table button.demo-sort {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--text-normal);
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-sort-indicator {
+  color: var(--interactive-accent);
+}
+
+.demo-projects .demo-cell-note {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* Board: four unfinished columns with terminal work in its own section. */
+.demo-projects .demo-projects-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(14rem, 1fr));
+  gap: 0.6rem;
+  align-items: start;
+}
+
+.demo-projects .demo-board-column {
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 0.5rem;
+  min-width: 0;
+  background: var(--background-primary-alt);
+}
+
+.demo-projects .demo-board-column.demo-drop-target {
+  border-color: var(--interactive-accent);
+  background: var(--background-modifier-hover);
+}
+
+.demo-projects .demo-board-column-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.demo-projects .demo-board-title {
+  font-weight: 600;
+}
+
+.demo-projects .demo-board-count {
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.demo-projects .demo-board-card {
+  margin-bottom: 0.5rem;
+  cursor: grab;
+}
+
+.demo-projects .demo-board-card.demo-dragging {
+  opacity: 0.5;
+}
+
+.demo-projects .demo-board-move {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+}
+
+.demo-projects .demo-board-status {
+  max-width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  padding: 0.2rem 0.4rem;
+  font-size: 0.8rem;
+}
+
+.demo-projects .demo-board-empty {
+  margin: 0;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.demo-projects .demo-projects-terminal {
+  margin-top: 1.5rem;
+}
+
+.demo-projects .demo-projects-terminal h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 900px) {
+  .demo-projects .demo-projects-board {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-projects .demo-projects-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Resource records (cssclasses: demo-resource): unlike the record dashboards,
+   the resource page deliberately keeps Obsidian's native Properties panel
+   visible. Type, Topics, URL and the association lists are edited through that
+   supported route, and ordinary Markdown writing below it is untouched. */
+.demo-resource .markdown-preview-sizer,
+.demo-resource .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-resource .metadata-container,
+.demo-resource .frontmatter-container {
+  display: block;
+}
+
+.demo-resource .inline-title {
+  margin-bottom: 0.25rem;
+}
+
+/* Resources (ticket 10): the global collection (cssclasses: demo-resources)
+   and the shared project/client/area Resources panel. Like the other dashboard
+   pages, the collection page hides its own title and the raw property panel and
+   renders its one embedded view as layout content rather than a document.
+   Filters are native buttons with visible focus; rows wrap within their own
+   region on compact layouts. */
+.demo-resources .markdown-preview-sizer,
+.demo-resources .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-resources .markdown-preview-section {
+  padding-bottom: 4rem;
+}
+
+.demo-resources .metadata-container,
+.demo-resources .frontmatter-container,
+.demo-resources .inline-title {
+  display: none !important;
+}
+
+.demo-resources .internal-embed .markdown-embed-title,
+.demo-resources .internal-embed .markdown-embed-link {
+  display: none !important;
+}
+
+.demo-resources .internal-embed .metadata-container,
+.demo-resources .internal-embed .frontmatter-container {
+  display: none !important;
+}
+
+.demo-resources .internal-embed .markdown-embed,
+.demo-resources .internal-embed.markdown-embed {
+  border-left: none;
+  padding-left: 0;
+  background: transparent;
+}
+
+.demo-resources .demo-resources-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0.25rem 0 1rem;
+}
+
+.demo-resources .demo-resources-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.demo-resources .demo-resources-actions button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-resources .demo-resources-actions button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-resources .demo-resources-actions button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-resources .demo-resources-actions button.demo-primary {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-resources .demo-filter-row,
+.demo-resources .demo-resources-active,
+.demo-record .demo-record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-resources .demo-filter-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  min-width: 3rem;
+}
+
+.demo-resources .demo-filter,
+.demo-resources .demo-filter-reset {
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-resources .demo-filter:hover,
+.demo-resources .demo-filter-reset:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-resources .demo-filter:focus-visible,
+.demo-resources .demo-filter-reset:focus-visible,
+.demo-record .demo-record-resources button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-resources .demo-filter-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-resources .demo-resource-list,
+.demo-record .demo-resource-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.demo-resources .demo-resources-integrity {
+  color: var(--text-muted);
+}
+
+.demo-record .demo-record-resources {
+  margin: 0.5rem 0 1.5rem;
+}
+
+.demo-record .demo-record-resources button {
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-record .demo-record-resources button.demo-primary {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+/* Archive (ticket 14): the explicit actions on record/resource rows and the
+   archived-record browse page (cssclasses: demo-archive). Reuses the accepted
+   dashboard chrome and native control states; rows wrap on compact layouts. */
+.demo-archive .markdown-preview-sizer,
+.demo-archive .cm-sizer {
+  max-width: none !important;
+}
+
+.demo-archive .demo-archive-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0.25rem 0 1rem;
+}
+
+.demo-archive .metadata-container,
+.demo-archive .frontmatter-container,
+.demo-archive .inline-title {
+  display: none !important;
+}
+
+.demo-archive .internal-embed .markdown-embed-title,
+.demo-archive .internal-embed .markdown-embed-link {
+  display: none !important;
+}
+
+.demo-archive .internal-embed .metadata-container,
+.demo-archive .internal-embed .frontmatter-container {
+  display: none !important;
+}
+
+.demo-archive .internal-embed .markdown-embed,
+.demo-archive .internal-embed.markdown-embed {
+  border-left: none;
+  padding-left: 0;
+  background: transparent;
+}
+
+.demo-archive .demo-filter-row,
+.demo-archive .demo-archive-active,
+.demo-archive .demo-archive-confirm,
+.demo-record .demo-archive-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.demo-archive .demo-filter-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  min-width: 3rem;
+}
+
+.demo-archive .demo-filter,
+.demo-archive .demo-filter-reset,
+.demo-archive .demo-archive-confirm button,
+.demo-resources .demo-archive-row,
+.demo-resources .demo-archive-confirm button {
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.demo-archive .demo-filter:hover,
+.demo-archive .demo-filter-reset:hover,
+.demo-archive .demo-archive-confirm button:hover,
+.demo-resources .demo-archive-row:hover,
+.demo-resources .demo-archive-confirm button:hover {
+  background: var(--interactive-hover);
+}
+
+.demo-archive .demo-filter:focus-visible,
+.demo-archive .demo-filter-reset:focus-visible,
+.demo-archive .demo-archive-confirm button:focus-visible,
+.demo-resources .demo-archive-row:focus-visible,
+.demo-resources .demo-archive-confirm button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.demo-archive .demo-filter-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-archive .demo-archive-confirm .demo-primary,
+.demo-record .demo-archive-confirm button.demo-primary,
+.demo-resources .demo-archive-confirm button.demo-primary {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.demo-archive .demo-archive-list {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.demo-archive .demo-archive-associations {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.demo-archive .demo-archive-integrity {
+  color: var(--text-muted);
+}
+
+.demo-archive-confirm p,
+.demo-record .demo-archive-confirm p {
+  margin: 0;
+}
+
+.demo-archive-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.demo-archive-error {
+  color: var(--text-error);
+}
+
+.demo-archive-target {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* Segment run embeds are list content, not documents: hide the embedded Base
+   toolbar (view name, sort/filter/properties/search) inside the scoped
+   dashboard surfaces. The recurring row renderer composes these runs into the
+   same ordered list as the shared rows. */
+.demo-daily .internal-embed.bases-embed :is(.bases-toolbar, .bases-view-header, button[aria-label="Tasks"], button[aria-label="Sort"], button[aria-label="Filter"], button[aria-label="Properties"], button[aria-label="Search"], [role="button"][aria-label="Tasks"], [role="button"][aria-label="Sort"], [role="button"][aria-label="Filter"], [role="button"][aria-label="Properties"], [role="button"][aria-label="Search"]),
+.demo-tasks .internal-embed.bases-embed :is(.bases-toolbar, .bases-view-header, button[aria-label="Tasks"], button[aria-label="Sort"], button[aria-label="Filter"], button[aria-label="Properties"], button[aria-label="Search"], [role="button"][aria-label="Tasks"], [role="button"][aria-label="Sort"], [role="button"][aria-label="Filter"], [role="button"][aria-label="Properties"], [role="button"][aria-label="Search"]),
+.demo-record .internal-embed.bases-embed :is(.bases-toolbar, .bases-view-header, button[aria-label="Tasks"], button[aria-label="Sort"], button[aria-label="Filter"], button[aria-label="Properties"], button[aria-label="Search"], [role="button"][aria-label="Tasks"], [role="button"][aria-label="Sort"], [role="button"][aria-label="Filter"], [role="button"][aria-label="Properties"], [role="button"][aria-label="Search"]) {
+  display: none !important;
+}
+
+/* Weekly Review (page cssclasses: demo-tasks). Plain functional layout for the
+   per-week checklist, the note-processing panels, and the reflect/context
+   lists; the final presentation pass belongs to root. */
+.demo-tasks .demo-review-checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.demo-tasks .demo-review-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.demo-tasks .demo-review-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.demo-tasks .demo-review-note {
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 0.75rem;
+}
+
+.demo-tasks .demo-review-note-actions,
+.demo-tasks .demo-review-note-panel,
+.demo-tasks .demo-review-note-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.demo-tasks .demo-review-note-actions {
+  margin-top: 0.4rem;
+}
+
+.demo-tasks .demo-review-note-panel {
+  margin-top: 0.5rem;
+}
+
+.demo-tasks .demo-review-topics {
+  min-width: 12rem;
+}
+
+.demo-tasks .demo-review-context h3,
+.demo-tasks .demo-review-journal h3 {
+  margin: 0.75rem 0 0.25rem;
+}

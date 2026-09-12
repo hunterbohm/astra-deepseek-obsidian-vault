@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "documents": {
+    "id:7434b096-9984-46e1-907b-00ff5d0ac80e": {
+      "kind": "area",
+      "recordId": "7434b096-9984-46e1-907b-00ff5d0ac80e",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:tasks -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n<!-- demo:record-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n"
+        }
+      },
+      "meta": {},
+      "previous": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:8c8758a5-62d5-497d-965f-d56f66849b82": {
+      "kind": "area",
+      "recordId": "8c8758a5-62d5-497d-965f-d56f66849b82",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:overview -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:abda647f-5d63-44a1-bba0-1a3a34dd4c63": {
+      "kind": "area",
+      "recordId": "abda647f-5d63-44a1-bba0-1a3a34dd4c63",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:overview -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:eb3ab79f-24e2-4a75-a6d4-573d2f6a8413": {
+      "kind": "area",
+      "recordId": "eb3ab79f-24e2-4a75-a6d4-573d2f6a8413",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:tasks -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n<!-- demo:record-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n"
+        }
+      },
+      "meta": {},
+      "previous": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:ecfb20ca-526a-4d26-9488-606e8ce27135": {
+      "kind": "area",
+      "recordId": "ecfb20ca-526a-4d26-9488-606e8ce27135",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:038881f8-411e-42e0-9d04-ae8ba24bb1ce": {
+      "kind": "area",
+      "recordId": "038881f8-411e-42e0-9d04-ae8ba24bb1ce",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:overview -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:3ec9c0a4-8bb4-4107-81e8-a4dc2613ef32": {
+      "kind": "note",
+      "recordId": "3ec9c0a4-8bb4-4107-81e8-a4dc2613ef32",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:08d85515-8168-4072-b86a-ca33e730442b": {
+      "kind": "note",
+      "recordId": "08d85515-8168-4072-b86a-ca33e730442b",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:08dd26d1-3db2-4617-9f2f-7acb6287f168": {
+      "kind": "journal",
+      "recordId": "08dd26d1-3db2-4617-9f2f-7acb6287f168",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:ed5df5b7-0416-4b81-91f5-af93c1b18e72": {
+      "kind": "daily",
+      "recordId": "ed5df5b7-0416-4b81-91f5-af93c1b18e72",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "daily-tasks": {
+          "logical": "<!-- demo:daily-tasks:start -->\n\n## Overdue\n\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"daily\", section: \"overdue\" });\n```\n\n## Today\n\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"daily\", section: \"today\" });\n```\n\n<!-- demo:daily-tasks:end -->",
+          "inner": "\n## Overdue\n\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"daily\", section: \"overdue\" });\n```\n\n## Today\n\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"daily\", section: \"today\" });\n```\n\n"
+        },
+        "daily-meetings": {
+          "logical": "<!-- demo:daily-meetings:start -->\n\n## Meetings\n\n![[System/Views/Daily Meetings.md]]\n\n<!-- demo:daily-meetings:end -->",
+          "inner": "\n## Meetings\n\n![[System/Views/Daily Meetings.md]]\n\n"
+        },
+        "daily-journal": {
+          "logical": "<!-- demo:daily-journal:start -->\n\n## Journal\n\n![[System/Views/Daily Journal.md]]\n\n<!-- demo:daily-journal:end -->",
+          "inner": "\n## Journal\n\n![[System/Views/Daily Journal.md]]\n\n"
+        }
+      }
+    },
+    "id:3adcbea5-6b2b-4879-a2dd-9c924951b7c1": {
+      "kind": "task",
+      "recordId": "3adcbea5-6b2b-4879-a2dd-9c924951b7c1",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:43b5cb97-82c8-4ec1-84a2-df0164b75ac1": {
+      "kind": "task",
+      "recordId": "43b5cb97-82c8-4ec1-84a2-df0164b75ac1",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:6643a608-6f95-4bb7-b724-4af5f8438512": {
+      "kind": "task",
+      "recordId": "6643a608-6f95-4bb7-b724-4af5f8438512",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:0f9494af-fd43-4365-a0a7-6d8d63368394": {
+      "kind": "task",
+      "recordId": "0f9494af-fd43-4365-a0a7-6d8d63368394",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:6daac681-10eb-487d-8626-04c64ca13af9": {
+      "kind": "task",
+      "recordId": "6daac681-10eb-487d-8626-04c64ca13af9",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:11f7a916-9506-4496-8b92-8cba6520119e": {
+      "kind": "task",
+      "recordId": "11f7a916-9506-4496-8b92-8cba6520119e",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:4678ab4a-dece-454e-8e9c-398c2ade1f49": {
+      "kind": "task",
+      "recordId": "4678ab4a-dece-454e-8e9c-398c2ade1f49",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:6602b464-01a7-4db5-99af-a76678bb4b3d": {
+      "kind": "task",
+      "recordId": "6602b464-01a7-4db5-99af-a76678bb4b3d",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:a11ca552-e6de-44f9-a14a-3253a663a4f0": {
+      "kind": "task",
+      "recordId": "a11ca552-e6de-44f9-a14a-3253a663a4f0",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:41d1a82b-c28b-4b60-bbbd-362082e7b7b8": {
+      "kind": "task",
+      "recordId": "41d1a82b-c28b-4b60-bbbd-362082e7b7b8",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:f35f5e39-7c46-45da-8cc8-4b3431075f81": {
+      "kind": "task",
+      "recordId": "f35f5e39-7c46-45da-8cc8-4b3431075f81",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:663b84de-8a8c-4081-9ac2-11a88f4f844c": {
+      "kind": "task",
+      "recordId": "663b84de-8a8c-4081-9ac2-11a88f4f844c",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:9d25cb11-92e9-4cd1-b389-6b52529b5589": {
+      "kind": "weekly",
+      "recordId": "9d25cb11-92e9-4cd1-b389-6b52529b5589",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "path:Projects.md": {
+      "kind": "projects-page",
+      "recordId": null,
+      "marker": false,
+      "meta": {
+        "layout": "board"
+      },
+      "regions": null
+    },
+    "id:88a6d792-ee65-4c2a-a54f-6c3d5b155e89": {
+      "kind": "project",
+      "recordId": "88a6d792-ee65-4c2a-a54f-6c3d5b155e89",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:tasks -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n<!-- demo:record-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n"
+        }
+      },
+      "meta": {},
+      "previous": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n![[System/Views/Record Notes.md]]\n<!-- demo:record-view:end -->",
+          "inner": "![[System/Views/Record Notes.md]]\n"
+        }
+      }
+    },
+    "id:0ba5d8d1-993b-470a-ad79-f104c835304d": {
+      "kind": "project",
+      "recordId": "0ba5d8d1-993b-470a-ad79-f104c835304d",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n![[System/Views/Record Resources.md]]\n<!-- demo:record-view:end -->",
+          "inner": "![[System/Views/Record Resources.md]]\n"
+        }
+      },
+      "meta": {},
+      "previous": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n![[System/Views/Record Notes.md]]\n<!-- demo:record-view:end -->",
+          "inner": "![[System/Views/Record Notes.md]]\n"
+        }
+      }
+    },
+    "id:92812c76-38db-412c-b422-ac3dad2342b2": {
+      "kind": "project",
+      "recordId": "92812c76-38db-412c-b422-ac3dad2342b2",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:tasks -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n<!-- demo:record-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n"
+        }
+      }
+    },
+    "id:25fb43f5-2a66-4c9c-a66a-aefe7912129c": {
+      "kind": "project",
+      "recordId": "25fb43f5-2a66-4c9c-a66a-aefe7912129c",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:tasks -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n<!-- demo:record-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n"
+        }
+      }
+    },
+    "id:4eb5d3f0-62ca-4fb7-a417-45445629afa5": {
+      "kind": "client",
+      "recordId": "4eb5d3f0-62ca-4fb7-a417-45445629afa5",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-view:end -->",
+          "inner": ""
+        }
+      }
+    },
+    "id:43b911bb-639b-4276-a060-6c219102ce9c": {
+      "kind": "contact",
+      "recordId": "43b911bb-639b-4276-a060-6c219102ce9c",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "regions": {
+        "record-view": {
+          "logical": "<!-- demo:record-view:start -->\n<!-- demo:record-tab:tasks -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n<!-- demo:record-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"record\" });\n```\n"
+        }
+      }
+    },
+    "id:42963f8b-34be-45da-a5bc-7c018ede6516": {
+      "kind": "meeting",
+      "recordId": "42963f8b-34be-45da-a5bc-7c018ede6516",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:2d9e6e40-09f7-44e3-bcf5-2a786c20bf75": {
+      "kind": "resource",
+      "recordId": "2d9e6e40-09f7-44e3-bcf5-2a786c20bf75",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "id:da77d123-00ae-48bc-9713-d6932c8de1e8": {
+      "kind": "resource",
+      "recordId": "da77d123-00ae-48bc-9713-d6932c8de1e8",
+      "marker": true,
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      }
+    },
+    "path:Tasks.md": {
+      "kind": "tasks-page",
+      "recordId": null,
+      "marker": false,
+      "regions": {
+        "tasks-view": {
+          "logical": "<!-- demo:tasks-view:start -->\n<!-- demo:tasks-view-state:{\"bases\":[\"System/Views/Dashboards/tasks/inbox.base\"]} -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"tasks\" });\n```\n<!-- demo:tasks-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"tasks\" });\n```\n"
+        }
+      },
+      "previous": {
+        "tasks-view": {
+          "logical": "<!-- demo:tasks-view:start -->\n<!-- demo:tasks-view-state:{\"bases\":[\"System/Views/Dashboards/tasks/today-overdue.base\",\"System/Views/Dashboards/tasks/today-today.base\"]} -->\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"tasks\" });\n```\n<!-- demo:tasks-view:end -->",
+          "inner": "```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"tasks\" });\n```\n"
+        }
+      },
+      "meta": {}
+    },
+    "path:Weekly Review.md": {
+      "kind": "review-page",
+      "recordId": null,
+      "marker": false,
+      "regions": {
+        "weekly-review": {
+          "logical": "<!-- demo:weekly-review:start tab=clear week=2026-09-06 -->\n\n## Task Inbox\n\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"review\", section: \"task-inbox\", weekStart: \"2026-09-06\", view: \"inbox\", filter: \"none\", sort: \"default\" });\n```\n\n## Note Inbox\n\n```dataviewjs\nawait dv.view(\"System/Views/weekly-review-content\", { surface: \"review-content\", section: \"note-inbox\", weekStart: \"2026-09-06\" });\n```\n\n<!-- demo:weekly-review:end -->",
+          "inner": "\n## Task Inbox\n\n```dataviewjs\nawait dv.view(\"System/Views/task-list\", { surface: \"review\", section: \"task-inbox\", weekStart: \"2026-09-06\", view: \"inbox\", filter: \"none\", sort: \"default\" });\n```\n\n## Note Inbox\n\n```dataviewjs\nawait dv.view(\"System/Views/weekly-review-content\", { surface: \"review-content\", section: \"note-inbox\", weekStart: \"2026-09-06\" });\n```\n\n"
+        }
+      },
+      "meta": {},
+      "previous": {
+        "weekly-review": {
+          "logical": "<!-- demo:weekly-review:start tab=reflect week=2026-09-06 -->\n\n## Completed work\n\n```dataviewjs\nawait dv.view(\"System/Views/weekly-review-content\", { surface: \"review-content\", section: \"completed\", weekStart: \"2026-09-06\" });\n```\n\n## Journal\n\n```dataviewjs\nawait dv.view(\"System/Views/weekly-review-content\", { surface: \"review-content\", section: \"journal\", weekStart: \"2026-09-06\" });\n```\n\n<!-- demo:weekly-review:end -->",
+          "inner": "\n## Completed work\n\n```dataviewjs\nawait dv.view(\"System/Views/weekly-review-content\", { surface: \"review-content\", section: \"completed\", weekStart: \"2026-09-06\" });\n```\n\n## Journal\n\n```dataviewjs\nawait dv.view(\"System/Views/weekly-review-content\", { surface: \"review-content\", section: \"journal\", weekStart: \"2026-09-06\" });\n```\n\n"
+        }
+      }
+    },
+    "id:90fba0c1-1602-470e-9f8a-abfccd0946fe": {
+      "kind": "task",
+      "recordId": "90fba0c1-1602-470e-9f8a-abfccd0946fe",
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "marker": true
+    },
+    "id:c0428128-f7c6-463a-ba1a-6f10ebf44055": {
+      "kind": "note",
+      "recordId": "c0428128-f7c6-463a-ba1a-6f10ebf44055",
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "marker": true
+    },
+    "id:ae36ebe6-32ba-4692-aa74-798bbd64b05d": {
+      "kind": "task",
+      "recordId": "ae36ebe6-32ba-4692-aa74-798bbd64b05d",
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "marker": true
+    },
+    "id:84817ecd-21fb-4975-aab4-66f3acb3661d": {
+      "kind": "journal",
+      "recordId": "84817ecd-21fb-4975-aab4-66f3acb3661d",
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "marker": true
+    },
+    "id:3f143ed9-56e5-471c-81e7-d626cc050c94": {
+      "kind": "journal",
+      "recordId": "3f143ed9-56e5-471c-81e7-d626cc050c94",
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "marker": true
+    },
+    "id:e4578ed5-2151-4119-a8cc-aaa61672572a": {
+      "kind": "journal",
+      "recordId": "e4578ed5-2151-4119-a8cc-aaa61672572a",
+      "created": {
+        "day": "2026-09-11",
+        "timezone": "America/Chicago"
+      },
+      "marker": true
+    }
+  }
+}

@@ -1,0 +1,558 @@
+/* Presentation shared by the Demo dashboards. Native editors and unrelated
+   notes keep Minimal's defaults. Functional styles live in demo-dashboards. */
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) {
+  --demo-control-height: 32px;
+  --demo-space: 8px;
+  --h1-size: 1.65em;
+  --h2-size: 1.15em;
+  --h3-size: 1em;
+  --h1-line-height: 1.25;
+  --h2-line-height: 1.35;
+}
+
+/* Generated views are part of a page, not quoted documents. */
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) h1 {
+  margin-bottom: 16px;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) > .markdown-preview-sizer {
+  max-width: 1120px !important;
+  margin-inline: auto !important;
+}
+
+.demo-daily .demo-task-row--history .demo-task-meta {
+  flex-basis: 100%;
+  margin-left: 0;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .bases-embed.tasknotes-view-active .bases-header {
+  display: none;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .block-language-dataviewjs :is(p:has(.bases-embed), .tn-bases-items-container) {
+  margin-block: 0 !important;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive) h2 {
+  margin-block: 24px 10px;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .markdown-preview-section > :is(.el-p, .el-pre):has(.internal-embed[src^="System/Views/"], .block-language-dataviewjs) {
+  margin-block: 8px !important;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) .internal-embed[src^="System/Views/"] {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  --embed-padding: 0;
+  --embed-border-start: 0;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) .internal-embed[src^="System/Views/"] :is(.markdown-embed-content, .markdown-preview-view, .markdown-preview-sizer) {
+  padding: 0 !important;
+  margin: 0;
+  min-height: 0 !important;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) .internal-embed[src^="System/Views/"] :is(.markdown-embed-title, .markdown-embed-link) {
+  display: none;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) :is(.demo-tasks-controls, .demo-record-controls, .demo-projects-controls, .demo-resources-controls) {
+  gap: 8px 12px;
+  margin: 0 0 16px;
+  align-items: center;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) :is(.demo-tasks-controls, .demo-record-controls, .demo-projects-controls, .demo-resources-controls, .demo-daily-controls, .demo-week-controls) :is(button, select) {
+  min-height: var(--demo-control-height);
+  height: auto;
+  padding: 5px 10px;
+  font-family: var(--font-interface);
+  font-size: var(--font-ui-small);
+  line-height: 1.3;
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+/* Views are navigation, not a row of primary actions. */
+:is(.demo-tasks, .demo-record, .demo-review) :is(.demo-tasks-tabs, .demo-record-tabs) {
+  flex: 1 0 100%;
+  order: 5;
+  gap: 4px;
+  padding: 0 0 5px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+:is(.demo-tasks, .demo-record, .demo-review) :is(.demo-tasks-tabs, .demo-record-tabs) button.demo-tab {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-muted);
+  padding-inline: 10px;
+  font-weight: var(--font-normal);
+}
+
+:is(.demo-tasks, .demo-record, .demo-review) :is(.demo-tasks-tabs, .demo-record-tabs) button.demo-tab-active {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+  font-weight: var(--font-semibold);
+}
+
+:is(.demo-tasks, .demo-record, .demo-projects, .demo-review) .demo-context-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-left: auto;
+  gap: 6px;
+}
+
+:is(.demo-tasks, .demo-record, .demo-projects, .demo-review) .demo-context-filters select {
+  width: auto;
+  min-width: 100px;
+  max-width: 220px;
+}
+
+:is(.demo-tasks, .demo-record, .demo-review) .demo-tasks-filters {
+  border: 0;
+  padding: 0;
+  order: 6;
+  flex-basis: 100%;
+}
+
+.demo-projects .demo-projects-layouts {
+  border-left: 0;
+  padding: 0;
+  gap: 2px;
+}
+
+.demo-projects .demo-projects-layouts button {
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.demo-projects .demo-projects-layouts button.demo-layout-active {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+  font-weight: var(--font-semibold);
+}
+
+:is(.demo-daily, .demo-weekly) :is(.demo-daily-controls, .demo-week-controls) {
+  gap: 6px;
+  margin: 0 0 8px;
+}
+
+.demo-daily .demo-daily-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.demo-daily .demo-daily-navigation button {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-muted);
+}
+
+.demo-record .demo-record-actions [data-control="archive:action"] {
+  margin-left: auto;
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-muted);
+}
+
+.demo-record .demo-record-actions {
+  flex: 1 0 100%;
+}
+
+.demo-record .demo-record-summary {
+  flex: 1 0 100%;
+  gap: 8px 20px;
+  margin-bottom: 4px;
+}
+
+.demo-record .demo-record-field-wide {
+  flex-basis: 100%;
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  column-gap: 12px;
+}
+
+.demo-record .demo-record-field-wide .demo-record-value {
+  max-width: 72ch;
+}
+
+@media (max-width: 600px) {
+  .demo-record .demo-record-field-wide {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+}
+
+.demo-resources .demo-resources-controls {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.demo-resources .demo-resources-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.demo-resources .demo-resources-active {
+  flex-basis: 100%;
+}
+
+.demo-resources .demo-resource-select {
+  max-width: 240px;
+}
+
+.demo-resources .demo-resource-list {
+  list-style: none;
+  padding: 0;
+}
+
+.demo-resources .demo-resource-list > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 3px 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.demo-resources .demo-resource-list > li > span {
+  grid-column: 1;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.demo-resources .demo-resource-list .demo-archive-row {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  color: var(--text-muted);
+  background: transparent;
+  border-color: transparent;
+}
+
+.demo-resources .demo-resource-list .demo-archive-confirm {
+  grid-column: 1 / -1;
+}
+
+.demo-tasks .demo-review-checklist {
+  order: 6;
+  flex: 1 0 100%;
+  margin: 0;
+  gap: 8px 24px;
+}
+
+.demo-tasks .demo-review-check {
+  min-height: 32px;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record) :is(.demo-task-actions, .demo-review-note-actions, .demo-review-note-panel) :is(button, select, input[type="text"]) {
+  min-height: 32px;
+  padding: 5px 10px;
+  font: inherit;
+  font-size: var(--font-ui-small);
+  box-shadow: none;
+}
+
+.demo-tasks .demo-review-note-panel:empty {
+  display: none;
+}
+
+.demo-tasks .demo-review-note-panel {
+  padding: 12px;
+  border-radius: 5px;
+  background: var(--background-secondary);
+}
+
+.demo-tasks .demo-review-note-panel-actions {
+  margin-left: auto;
+  justify-content: flex-end;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-resources, .demo-projects, .demo-archive) :is(button, select, a, input):focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-record) :is(.block-language-base, .bases-embed, .demo-task-list--recurring) {
+  margin-bottom: 6px;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) :is(.demo-task-row--recurring, .demo-task-row--history) {
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+  border-radius: 0;
+  background: transparent;
+  gap: 6px 10px;
+}
+
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .demo-task-status,
+.demo-projects :is(.demo-project-label, .demo-project-chart-title),
+.demo-record .demo-record-label {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.demo-projects .demo-projects-cards {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+  gap: 12px;
+}
+
+.demo-projects .demo-project-card {
+  padding: 14px;
+  border-radius: 6px;
+}
+
+.demo-projects .demo-project-chart-title {
+  margin: 12px 0 6px;
+  font-size: var(--font-ui-small);
+  font-weight: var(--font-semibold);
+}
+
+.demo-projects :is(.demo-project-empty, .demo-board-empty) {
+  color: var(--text-muted);
+}
+
+.demo-projects .demo-chart-list {
+  margin-block: 0;
+}
+
+.demo-task-more {
+  position: relative;
+}
+
+.demo-task-more > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 7px 10px;
+  min-height: 32px;
+  border-radius: 5px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+.demo-task-more > summary::-webkit-details-marker { display: none; }
+.demo-task-more > summary:hover { background: var(--background-modifier-hover); }
+.demo-task-more > summary:focus-visible { outline: 2px solid var(--interactive-accent); }
+
+.demo-task-more-actions {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  z-index: 20;
+  min-width: 150px;
+  padding: 6px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-primary);
+  box-shadow: var(--shadow-s);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* The chart already has visible labels and counts. Keep its linear text
+   alternative available to assistive technology without repeating it. */
+.demo-sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+@media (max-width: 600px) {
+  :is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) {
+    --demo-control-height: 40px;
+  }
+  :is(.demo-tasks, .demo-record, .demo-projects, .demo-review) .demo-context-filters {
+    flex: 1 0 100%;
+    margin-left: 0;
+  }
+  :is(.demo-tasks, .demo-record, .demo-projects, .demo-review) .demo-context-filters select {
+    flex: 1 1 100px;
+    min-width: 0;
+    max-width: 100%;
+  }
+  :is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .demo-task-actions {
+    flex-basis: 100%;
+  }
+  .demo-projects .demo-projects-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Markdown paragraph margins otherwise add two blank lines around each
+   generated control block and simple empty state. */
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) .el-p > p:has(> .internal-embed[src^="System/Views/"]) {
+  margin-block: 0;
+}
+:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-archive, .demo-review) .block-language-dataviewjs > p {
+  margin-block: 8px;
+}
+.demo-record .demo-record-controls { margin-bottom: 0; }
+@media (max-width: 600px) {
+  .demo-task-more > summary { min-height: 40px; padding-block: 11px; }
+}
+@media (max-width: 600px) {
+  :is(.demo-daily, .demo-tasks, .demo-record, .demo-review) :is(.demo-task-actions, .demo-review-note-actions, .demo-review-note-panel, .demo-filing-recovery) :is(button, select, input[type="text"]),
+  .demo-tasks .demo-review-check {
+    min-height: 40px;
+  }
+}
+
+.demo-review-range {
+  margin-left: auto;
+  align-self: center;
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+.demo-tasks .demo-tasks-controls { margin-bottom: 0; }
+
+/* Area project results follow their tabs and filters, rather than becoming
+   another flex item alongside the capture controls. */
+.demo-record .demo-record-controls > .demo-context-filters {
+  order: 6;
+  flex: 1 0 100%;
+  margin-left: 0;
+}
+.demo-record .demo-record-controls > .demo-record-projects {
+  order: 7;
+  flex: 1 0 100%;
+}
+.demo-record .demo-record-projects > :is(ul, p) { margin-block: 8px; }
+.demo-tasks .demo-tasks-controls > .demo-context-filters {
+  order: 6;
+  flex: 1 0 100%;
+  margin-left: 0;
+}
+.demo-review-week-actions { width: 100%; }
+.demo-review-week-actions [data-control="week:previous"] { order: 1; }
+.demo-review-week-actions [data-control="week:select"] { order: 2; min-width: 0; }
+.demo-review-week-actions [data-control="week:next"] { order: 3; }
+.demo-review-week-actions [data-control="week:current"] { order: 4; }
+.demo-review-week-actions [data-control="week:open"],
+.demo-review-week-actions [data-control="week:create"] { order: 5; }
+@media (max-width: 600px) {
+  .demo-review-week-actions [data-control="week:previous"],
+  .demo-review-week-actions [data-control="week:next"] { flex: 0 0 40px; }
+  .demo-review-week-actions [data-control="week:select"] { flex: 1 1 calc(100% - 100px); max-width: calc(100% - 92px); }
+}
+
+/* Keep recurring titles and dates together, with one compact action group. */
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .demo-task-row--recurring {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 4px 10px;
+}
+:is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .demo-task-row--recurring .demo-task-title {
+  grid-column: 1 / 3;
+  grid-row: 1;
+  color: var(--text-normal);
+  font-size: var(--font-text-size);
+  font-weight: var(--font-normal);
+}
+.demo-task-row--recurring > .demo-task-status { grid-column: 1; grid-row: 2; }
+.demo-task-row--recurring > .demo-task-meta { grid-column: 2; grid-row: 2; }
+.demo-task-row--recurring > .demo-task-actions { grid-column: 3; grid-row: 1 / 3; }
+@media (max-width: 600px) {
+  :is(.demo-daily, .demo-tasks, .demo-record, .demo-review) .demo-task-row--recurring {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .demo-task-row--recurring > .demo-task-actions { grid-column: 1 / 3; grid-row: 3; margin-top: 4px; }
+}
+
+/* Editable record context; identity and presentation fields stay in source. */
+.demo-record .metadata-container:not(.internal-embed .metadata-container) {
+  display: block !important;
+  margin-bottom: 20px;
+}
+.markdown-preview-view .metadata-property:is([data-property-key="id"], [data-property-key="cssclasses"], [data-property-key="area_key"]) { display: none; }
+.demo-record .demo-record-summary:not(.demo-area-summary) .demo-record-field:not(:has(.demo-record-status)):not([data-field="Primary contacts"]) { display: none; }
+.demo-record .demo-record-summary { margin: 0; }
+.demo-project-details { margin-top: 12px; }
+.demo-project-details > summary { color: var(--text-muted); cursor: pointer; font-size: var(--font-ui-small); }
+.demo-project-details > summary:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: 3px; }
+.demo-projects .demo-project-card { background: var(--background-primary); }
+
+.demo-record .inline-title:not(.internal-embed .inline-title) { display: block !important; font-size: 1.8em; margin-bottom: 16px; }
+.demo-record .el-h1:not(.internal-embed .el-h1):not(.el-h1 ~ .el-h1) { display: none; }
+.demo-record .metadata-container { --metadata-label-width: 170px; }
+.demo-record .demo-record-controls { column-gap: 16px; }
+.demo-record .demo-record-actions { justify-content: flex-start; }
+.demo-record .demo-record-actions [data-control="archive:action"] { margin-left: 8px; }
+.demo-record .demo-record-summary { flex: 0 0 auto; }
+.demo-record .metadata-property[data-property-key="status"] { display: none; }
+
+.demo-daily .demo-week-controls { margin: 0; }
+.demo-daily .demo-week-controls button.demo-primary { background: transparent; border-color: transparent; color: var(--text-muted); }
+.demo-daily .demo-daily-controls { margin-bottom: 16px; }
+.demo-daily .demo-daily-navigation { align-items: center; }
+.demo-daily .demo-week-select { max-width: 180px; }
+.demo-record .demo-area-summary { flex: 1 0 100%; }
+.demo-record .demo-record-actions { flex: 0 1 auto; }
+.demo-record .demo-record-controls > .demo-record-tabs { margin-top: 8px; }
+
+.demo-daily .el-h2:has(+ .el-pre [data-demo-empty-section="true"]),
+.demo-daily .el-pre:has([data-demo-empty-section="true"]),
+.demo-daily .el-h2:has(+ .el-p [data-demo-empty-section="true"]),
+.demo-daily .el-p:has([data-demo-empty-section="true"]) { display: none; }
+.demo-created-details > summary { cursor: pointer; color: var(--text-muted); }
+.demo-created-details > summary:focus-visible { outline: 2px solid var(--interactive-accent); }
+
+.demo-tasks .demo-review-note { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 8px 16px; }
+.demo-note-filing > summary { cursor: pointer; color: var(--text-muted); padding: 4px 8px; font-size: var(--font-ui-small); }
+.demo-note-filing > summary:focus-visible { outline: 2px solid var(--interactive-accent); }
+.demo-tasks .demo-review-note-panel { grid-column: 1 / -1; }
+@media (max-width: 600px) {
+ .demo-tasks .demo-review-note { grid-template-columns: minmax(0, 1fr); }
+ .demo-note-filing > summary { min-height: 40px; }
+}
+
+.demo-record .metadata-property[data-property-key="title"] { display: none; }
+.markdown-preview-view:has(.task-card-note-widget) .inline-title { display: none; }
+.markdown-preview-view:has(.task-card-note-widget) > .markdown-preview-sizer { max-width: 1120px !important; margin-inline: auto !important; }
+
+.demo-resource > .markdown-preview-sizer { max-width: 1120px !important; margin-inline: auto !important; }
+.demo-resource .metadata-container { --metadata-label-width: 170px; }
+.demo-resource .metadata-property[data-property-key="title"],
+.demo-resource .el-h1:not(.internal-embed .el-h1):not(.el-h1 ~ .el-h1) { display: none; }
+.demo-resource .inline-title { font-size: 1.8em; margin-bottom: 16px; }
+.demo-record .demo-record-controls:has([data-field="Primary contacts"]) .demo-record-summary { flex: 1 0 100%; }
+.demo-record .demo-record-controls:has([data-field="Primary contacts"]) .demo-record-actions { margin-top: 8px; }
+
+.markdown-preview-view:is(.demo-daily, .demo-weekly, .demo-tasks, .demo-projects, .demo-record, .demo-resources, .demo-resource, .demo-archive) { container-type: inline-size; }
+@container (max-width: 600px) {
+  .demo-record .metadata-container, .demo-resource .metadata-container { --metadata-label-width: 115px; }
+  .demo-projects .demo-projects-board, .demo-projects .demo-projects-cards { grid-template-columns: minmax(0, 1fr); }
+  .demo-daily .demo-daily-navigation { margin-left: 0; flex-basis: 100%; }
+  .demo-tasks .demo-review-note { grid-template-columns: minmax(0, 1fr); }
+  .demo-task-row--recurring { grid-template-columns: auto minmax(0, 1fr) !important; }
+  .demo-task-row--recurring > .demo-task-actions { grid-column: 1 / 3; grid-row: 3; }
+  .demo-context-filters { margin-left: 0 !important; flex-wrap: wrap; }
+  .demo-context-filters select { min-width: 0 !important; max-width: 100% !important; }
+}
+
+/* Shared embeds never introduce a second document title. */
+.internal-embed[src^="System/Views/"] .inline-title,
+.internal-embed[src^="System/Views/"] .metadata-container { display: none !important; }
+.markdown-preview-view:not(.demo-record):not(.demo-resource):has(> .markdown-preview-sizer > .el-h1) > .markdown-preview-sizer > .mod-header > .inline-title { display: none; }
+
+/* Hide internal record identity in both reading and live preview modes. */
+.demo-record .metadata-property[data-property-key="id"] { display: none !important; }

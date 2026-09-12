@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "days": {
+    "2026-09-11": {
+      "day": "2026-09-11",
+      "coverage": "partial",
+      "firstObservedAt": "2026-09-11T16:32:13.055-05:00",
+      "lastObservedAt": "2026-09-11T21:11:52.013-05:00",
+      "frozen": false,
+      "frozenAt": null,
+      "rows": {
+        "3adcbea5-6b2b-4879-a2dd-9c924951b7c1": {
+          "key": "3adcbea5-6b2b-4879-a2dd-9c924951b7c1",
+          "taskId": "3adcbea5-6b2b-4879-a2dd-9c924951b7c1",
+          "occurrenceDate": null,
+          "recurring": false,
+          "title": "Sketch the enquiry-to-booking steps",
+          "status": "in-progress",
+          "scheduled": "2026-09-11",
+          "due": null,
+          "projects": [
+            "Projects/Improve customer intake"
+          ],
+          "area": null,
+          "client": null,
+          "outcome": null,
+          "firstObservedAt": "2026-09-11T18:09:13.143-05:00",
+          "observedAt": "2026-09-11T21:11:52.013-05:00"
+        },
+        "0f9494af-fd43-4365-a0a7-6d8d63368394": {
+          "key": "0f9494af-fd43-4365-a0a7-6d8d63368394",
+          "taskId": "0f9494af-fd43-4365-a0a7-6d8d63368394",
+          "occurrenceDate": null,
+          "recurring": false,
+          "title": "Write the proposal scope",
+          "status": "ready",
+          "scheduled": "2026-09-11",
+          "due": null,
+          "projects": [
+            "Projects/Refine the consulting proposal"
+          ],
+          "area": null,
+          "client": null,
+          "outcome": null,
+          "firstObservedAt": "2026-09-11T18:09:16.215-05:00",
+          "observedAt": "2026-09-11T21:11:52.013-05:00"
+        },
+        "4678ab4a-dece-454e-8e9c-398c2ade1f49@2026-09-11": {
+          "key": "4678ab4a-dece-454e-8e9c-398c2ade1f49@2026-09-11",
+          "taskId": "4678ab4a-dece-454e-8e9c-398c2ade1f49",
+          "occurrenceDate": "2026-09-11",
+          "recurring": true,
+          "title": "Take a 20-minute walk",
+          "status": "ready",
+          "scheduled": "2026-09-11",
+          "due": null,
+          "projects": [],
+          "area": "[[Areas/Health]]",
+          "client": null,
+          "outcome": {
+            "complete": false,
+            "skipped": false
+          },
+          "firstObservedAt": "2026-09-11T18:09:19.391-05:00",
+          "observedAt": "2026-09-11T21:11:52.013-05:00"
+        }
+      }
+    }
+  }
+}

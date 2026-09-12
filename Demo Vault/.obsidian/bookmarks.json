@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "System/Views/Daily Entry.md",
+      "subpath": null,
+      "title": "Daily"
+    },
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "Tasks.md",
+      "subpath": null
+    },
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "Projects.md",
+      "subpath": null
+    },
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "Resources.md",
+      "subpath": null
+    },
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "Areas/Clients.md",
+      "subpath": null
+    },
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "Weekly Review.md",
+      "subpath": null
+    },
+    {
+      "type": "file",
+      "ctime": 1789169339330,
+      "path": "Archive.md",
+      "subpath": null
+    }
+  ]
+}

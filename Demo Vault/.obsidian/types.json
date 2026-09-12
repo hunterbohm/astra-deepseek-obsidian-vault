@@ -1,0 +1,13 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "dateCreated": "datetime",
+    "dateModified": "datetime",
+    "starts_at": "datetime",
+    "date": "date",
+    "week_start": "date",
+    "completedDate": "datetime"
+  }
+}
